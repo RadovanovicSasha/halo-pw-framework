@@ -10,6 +10,14 @@ This framework automates a public third-party website (`halooglasi.com`).
 
 Because the target website is protected by Cloudflare and other anti-bot mechanisms, GitHub-hosted CI runners may occasionally be blocked before the application becomes reachable. See [CI Scope & Known Limitations](#ci-scope--known-limitations) below for how the suite is scoped around this and what the framework does when it happens.
 
+## API Testing Scope
+
+API automation is an integral part of my testing approach. When exploring an application, I first investigate available API endpoints, documentation, schemas and authentication mechanisms to identify opportunities for API-level testing.
+
+For this project, API automation was not implemented because accessible API documentation and schema definitions were not available in the target environment. Where API access is available, I use Playwright's built-in `APIRequestContext` to create and manage API tests, validate responses, check data consistency and perform JSON Schema validation.
+
+I also use API requests to support UI testing where appropriate, particularly for test data setup and validation, reducing unnecessary reliance on UI interactions.
+
 ## Technologies
 
 - [Playwright Test](https://playwright.dev/) (`@playwright/test`)
