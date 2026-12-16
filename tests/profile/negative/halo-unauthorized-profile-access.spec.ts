@@ -1,4 +1,4 @@
-import { test, expect } from '../BaseTest';
+import { test, expect } from '../../BaseTest';
 
 test('Halo: neulogovan korisnik pri direktnom pristupu profilu biva preusmeren na prijavu', async ({
   haloLoginPage,

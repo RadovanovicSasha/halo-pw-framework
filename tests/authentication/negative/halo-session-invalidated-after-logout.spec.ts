@@ -1,5 +1,5 @@
-import { test, expect } from '../BaseTest';
-import { config } from '../../config/env';
+import { test, expect } from '../../BaseTest';
+import { config } from '../../../config/env';
 
 test('Halo: posle izlogovanja direktan pristup profilu ponovo traži prijavu', async ({
   haloLoginPage,

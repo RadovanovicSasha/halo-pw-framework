@@ -1,7 +1,8 @@
-import { test, expect } from '../BaseTest';
-import { config } from '../../config/env';
 
-test('Halo: cookies -> uloguj se -> user/pass -> uloguj me', async ({ haloLoginPage, haloProfilePage, page }) => {
+import { test, expect } from '../../BaseTest';
+import { config } from '../../../config/configReader';
+
+test('Halo: login with valid credentials', async ({ haloLoginPage, haloProfilePage, page }) => {
   await haloLoginPage.handleKnownObstacles();
   await haloLoginPage.goToLogin();
 

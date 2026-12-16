@@ -1,4 +1,4 @@
-import { test, expect } from '../BaseTest';
+import { test, expect } from '../../BaseTest';
 
 test('Halo: prijava sa praznim poljima prikazuje validacione greške i ne pušta dalje', async ({
   haloLoginPage,

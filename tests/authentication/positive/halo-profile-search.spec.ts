@@ -1,6 +1,6 @@
-import { test, expect } from '../BaseTest';
-import { config } from '../../config/env';
-import { searchData } from '../../testdata/searchData';
+import { test, expect } from '../../BaseTest';
+import { config } from '../../../config/env';
+import { searchData } from '../../../testdata/searchData';
 
 test('Halo: posle logina radi global search u headeru', async ({ haloLoginPage, searchResultsPage, page }) => {
   await haloLoginPage.handleKnownObstacles();

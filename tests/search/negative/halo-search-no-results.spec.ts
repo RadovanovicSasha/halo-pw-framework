@@ -1,4 +1,4 @@
-import { test, expect } from '../BaseTest';
+import { test, expect } from '../../BaseTest';
 
 test('Halo: pretraga nepostojećeg pojma ne vraća kartice oglasa', async ({
   haloLoginPage,

@@ -1,8 +1,8 @@
+
 import { Page, Locator } from '@playwright/test';
-import { BasePage } from './BasePage';
+import { BasePage } from '../BasePage';
 
 export class HaloLoginPage extends BasePage {
-
   readonly loginLink: Locator;
 
   readonly username: Locator;
@@ -15,20 +15,22 @@ export class HaloLoginPage extends BasePage {
   constructor(page: Page) {
     super(page);
 
-    // header link: "Uloguj se" (href starts with /prijava)
     this.loginLink = page.locator('a[href^="/prijava"]');
 
-    // login form
     this.username = page.getByLabel(/E-mail ili korisničko ime/i);
     this.password = page.getByLabel(/Lozinka/i);
     this.loginBtn = page.getByRole('button', { name: /Uloguj me/i });
 
-    // error box shown on invalid credentials
-    this.invalidLoginError = page.getByText('Neispravno korisničko ime ili lozinka.');
+    this.invalidLoginError = page.getByText(
+      'Neispravno korisničko ime ili lozinka.'
+    );
 
-    // fields get this class when the form is submitted empty (client/server validation)
-    this.usernameFieldError = page.locator('#EMailOrUsername.input-validation-error');
-    this.passwordFieldError = page.locator('#Password.input-validation-error');
+    this.usernameFieldError = page.locator(
+      '#EMailOrUsername.input-validation-error'
+    );
+    this.passwordFieldError = page.locator(
+      '#Password.input-validation-error'
+    );
   }
 
   async login(user: string, pass: string) {

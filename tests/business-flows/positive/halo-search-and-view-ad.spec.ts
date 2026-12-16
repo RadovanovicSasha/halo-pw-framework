@@ -1,6 +1,6 @@
-import { test, expect } from '../BaseTest';
-import { config } from '../../config/env';
-import { searchData } from '../../testdata/searchData';
+import { test, expect } from '../../BaseTest';
+import { config } from '../../../config/env';
+import { searchData } from '../../../testdata/searchData';
 
 test('Halo: login, pretraga, otvaranje oglasa i pregled detalja', async ({
   haloLoginPage,

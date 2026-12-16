@@ -1,5 +1,5 @@
-import { test, expect } from '../BaseTest';
-import { config } from '../../config/env';
+import { test, expect } from '../../BaseTest';
+import { config } from '../../../config/env';
 
 test('Halo: logout flow', async ({ haloLoginPage, logoutHeaderPage, page }) => {
 
